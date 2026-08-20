@@ -1,10 +1,17 @@
 {
-  "name": "my-extension-pack",
-  "displayName": "My Extension Pack",
-  "description": "A curated collection of Visual Studio Code extensions.",
+  "name": "minimal-python",
+  "displayName": "Minimal Python",
+  "description": "A minimal, practical Visual Studio Code extension pack for Python development.",
   "version": "0.0.1",
-  "publisher": "your-publisher-id",
+  "publisher": "niyang520",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/niyang520/minimal-python.git"
+  },
+  "bugs": {
+    "url": "https://github.com/niyang520/minimal-python/issues"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
@@ -12,13 +19,24 @@
     "Extension Packs"
   ],
   "keywords": [
-    "extension pack"
+    "extension pack",
+    "python",
+    "jupyter"
   ],
-  "extensionPack": [],
+  "extensionPack": [
+    "njpwerner.autodocstring",
+    "ms-python.black-formatter",
+    "ms-python.debugpy",
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "tamasfe.even-better-toml",
+    "donjayamanne.githistory",
+    "mechatroner.rainbow-csv"
+  ],
   "scripts": {
     "check": "node scripts/check-package.mjs",
-    "package": "npm run check && vsce package",
-    "publish": "npm run check && vsce publish"
+    "package": "npm run check && vsce package --no-dependencies --allow-missing-repository",
+    "publish": "npm run check && vsce publish --no-dependencies --allow-missing-repository"
   },
   "devDependencies": {
     "@vscode/vsce": "^3.6.0"
