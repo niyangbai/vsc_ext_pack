@@ -1,5 +1,7 @@
 # Minimal Python
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.txt)
+
 A minimal, practical extension pack for Python development in Visual Studio Code.
 
 ## Included extensions

@@ -2,7 +2,8 @@
   "name": "minimal-python",
   "displayName": "Minimal Python",
   "description": "A minimal, practical Visual Studio Code extension pack for Python development.",
-  "version": "0.0.1",
+  "icon": "images/icon.jpg",
+  "version": "0.0.2",
   "publisher": "niyang520",
   "license": "MIT",
   "repository": {
@@ -31,6 +32,8 @@
     "ms-toolsai.jupyter",
     "tamasfe.even-better-toml",
     "donjayamanne.githistory",
+    "oderwat.indent-rainbow",
+    "DotJoshJohnson.xml",
     "mechatroner.rainbow-csv"
   ],
   "scripts": {
